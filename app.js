@@ -28,16 +28,27 @@
     //     })
     // })
 
-    const getpromise = ()=>{
-        return new Promise((resolve, reject)=>{
-console.log("i am a promise");
-  resolve("succes")
+//     const getpromise = ()=>{
+//         return new Promise((resolve, reject)=>{
+// console.log("i am a promise");
+//   resolve("succes")
 
-        });
-    };
+//         });
+//     };
 
-    let promise = getpromise();
-    promise.then((res)=>{
-console.log("promise fullfiled", res);
+//     let promise = getpromise();
+//     promise.then((res)=>{
+// console.log("promise fullfiled", res);
 
-    });
+//     });
+
+
+function asyncfunc(){
+    return new Promise((resolve,reject)=>{
+setTimeout(()=>{
+console.log("some data")
+resolve("succes")
+},)
+
+});
+}
